@@ -1,3 +1,5 @@
+# adding folders is fine, but don't add binary files because they can brick even if original data is restored, you can never trust them
+
 import os
 
 def main():
